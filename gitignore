@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated lecture files
+audio/*
+!audio/.gitkeep
+
+videos/*
+!videos/.gitkeep
+
+transcripts/*
+!transcripts/.gitkeep
+
+chunks/*
+!chunks/.gitkeep
+
+data/*
+!data/.gitkeep
+
+# Secrets
+.env
+
+# Editor
+.vscode/

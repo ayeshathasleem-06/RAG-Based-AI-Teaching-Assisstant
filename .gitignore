@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Do not commit uploaded lecture media or generated local data
+videos/*
+audio/*
+transcripts/*
+chunks/*
+data/*
+!videos/.gitkeep
+!audio/.gitkeep
+!transcripts/.gitkeep
+!chunks/.gitkeep
+!data/.gitkeep
+
+.env

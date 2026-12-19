@@ -1,0 +1,8 @@
+streamlit
+openai-whisper
+torch
+sentence-transformers
+pandas
+numpy
+joblib
+requests
